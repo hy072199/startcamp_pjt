@@ -137,15 +137,15 @@
 <body class="bg-cream selection:bg-butter">
 
     <!-- Navigation -->
-    <nav class="fixed top-0 left-0 w-full bg-cream/90 backdrop-blur-md border-b-2 border-charcoal z-50 py-3 px-6 transition-all duration-300">
+    <nav class="fixed top-0 left-0 w-full bg-cream/90 backdrop-blur-md border-b-2 border-charcoal z-50 py-3 px-4 md:px-6 transition-all duration-300">
         <div class="max-w-6xl mx-auto flex justify-between items-center">
-            <a href="#" class="flex items-center gap-2 font-cute text-2xl font-bold text-charcoal tracking-wider">
-                <span class="bg-butter p-1.5 rounded-full border border-charcoal inline-block">🐾</span>
-                <span>의젓한 점박이 신사, <span class="text-charcoal underline decoration-butter decoration-4">꼬미</span></span>
+            <a href="#" class="flex items-center gap-1.5 font-cute text-xl md:text-2xl font-bold text-charcoal tracking-wider">
+                <span class="bg-butter p-1 rounded-full border border-charcoal inline-block text-base">🐾</span>
+                <span class="text-lg md:text-xl">의젓한 점박이 신사, <span class="text-charcoal underline decoration-butter decoration-4">꼬미</span></span>
             </a>
             
             <!-- Mobile Menu Toggle Button -->
-            <button id="mobile-menu-btn" class="md:hidden text-charcoal text-xl focus:outline-none p-1" aria-label="메뉴 열기">
+            <button id="mobile-menu-btn" class="md:hidden text-charcoal text-xl focus:outline-none p-2" aria-label="메뉴 열기">
                 <i class="fa-solid fa-bars-staggered"></i>
             </button>
 
@@ -161,29 +161,29 @@
 
         <!-- Mobile Drawer Menu -->
         <div id="mobile-menu" class="hidden md:hidden absolute top-[100%] left-0 w-full bg-cream border-b-2 border-charcoal px-6 py-4 flex flex-col gap-4 font-cute text-lg font-bold shadow-lg">
-            <a href="#hero" class="mobile-link hover:text-butterDark text-charcoal">인트로</a>
-            <a href="#history" class="mobile-link hover:text-butterDark text-charcoal">꼬미의 역사</a>
-            <a href="#identity" class="mobile-link hover:text-butterDark text-charcoal">반전 매력</a>
-            <a href="#interaction" class="mobile-link hover:text-butterDark text-charcoal">꼬미 놀아주기</a>
-            <a href="#guestbook" class="mobile-link hover:text-butterDark text-charcoal">랜선 응원</a>
+            <a href="#hero" class="mobile-link hover:text-butterDark text-charcoal py-1">인트로</a>
+            <a href="#history" class="mobile-link hover:text-butterDark text-charcoal py-1">꼬미의 역사</a>
+            <a href="#identity" class="mobile-link hover:text-butterDark text-charcoal py-1">반전 매력</a>
+            <a href="#interaction" class="mobile-link hover:text-butterDark text-charcoal py-1">꼬미 놀아주기</a>
+            <a href="#guestbook" class="mobile-link hover:text-butterDark text-charcoal py-1">랜선 응원</a>
         </div>
     </nav>
 
     <!-- Hero Section (Intro) -->
-    <section id="hero" class="min-h-screen pt-28 pb-16 flex flex-col justify-center items-center px-4 md:px-8 relative overflow-hidden">
+    <section id="hero" class="min-h-screen pt-24 pb-16 flex flex-col justify-center items-center px-4 md:px-8 relative overflow-hidden">
         <!-- Floating shapes for witty visual cue -->
         <div class="absolute top-[20%] left-[10%] w-12 h-12 bg-butter/40 rounded-full blur-sm floating hidden md:block"></div>
         <div class="absolute bottom-[20%] right-[10%] w-16 h-16 bg-charcoal/5 rounded-full blur-sm floating hidden md:block" style="animation-delay: 1s;"></div>
         
         <div class="max-w-4xl w-full text-center z-10">
             <!-- Badge -->
-            <div class="inline-flex items-center gap-1.5 bg-butter border-2 border-charcoal rounded-full px-4 py-1.5 text-sm font-bold text-charcoal mb-6 shadow-[2px_2px_0px_rgba(58,58,58,1)] animate-bounce">
+            <div class="inline-flex items-center gap-1.5 bg-butter border-2 border-charcoal rounded-full px-4 py-1.5 text-xs md:text-sm font-bold text-charcoal mb-6 shadow-[2px_2px_0px_rgba(58,58,58,1)] animate-bounce">
                 <span>🎂 꼬미 탄생 11주년 기념 사이트</span>
             </div>
 
             <!-- Catchphrase -->
-            <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-charcoal tracking-tight leading-tight mb-8">
-                "꼬질이 <span class="bg-butter/60 px-2 rounded-lg">솜뭉치</span>에서<br class="md:hidden"> 의젓한 <span class="relative inline-block">
+            <h1 class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-extrabold text-charcoal tracking-tight leading-tight mb-6 md:mb-8">
+                "꼬질이 <span class="bg-butter/60 px-1 rounded-lg">솜뭉치</span>에서<br class="md:hidden"> 의젓한 <span class="relative inline-block">
                     점박이 신사
                     <svg class="absolute -bottom-2 left-0 w-full h-3 text-charcoal" viewBox="0 0 100 10" preserveAspectRatio="none">
                         <path d="M0,5 Q50,10 100,5" stroke="currentColor" stroke-width="4" fill="transparent"></path>
@@ -192,25 +192,25 @@
                 꼬미의 찬란한 11년"
             </h1>
 
-            <p class="text-base md:text-xl text-gray-600 font-cute font-bold tracking-wide mb-10 max-w-xl mx-auto">
-                새침하고 시크하지만 누구보다 깊은 정을 가진 꼬미,<br>
+            <p class="text-sm sm:text-base md:text-xl text-gray-600 font-cute font-bold tracking-wide mb-8 md:mb-10 max-w-xl mx-auto px-2">
+                새침하고 시크하지만 누구보다 깊은 정을 가진 꼬미,<br class="hidden sm:inline">
                 하얀 솜털 속에 비밀 점박이를 숨긴 11살 동안 강아지의 매력 속으로!
             </p>
 
             <!-- Interactive Main Hero Character Card -->
-            <div class="relative max-w-md mx-auto mb-12">
-                <div class="sketch-border bg-white rounded-2xl overflow-hidden p-6 relative group transition-all duration-300 hover:rotate-1">
-                    <!-- Spot Pattern Overlay reveal on hover -->
-                    <div class="absolute inset-0 bg-cream/95 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-center items-center p-6 z-20 pointer-events-none">
-                        <div class="spot-pattern w-24 h-24 rounded-full border-4 border-charcoal mb-4 shadow-[4px_4px_0px_#3a3a3a]"></div>
-                        <h4 class="text-xl font-bold font-cute text-charcoal">앗! 꼬미의 비밀 점박이를 찾으셨군요!</h4>
-                        <p class="text-sm text-gray-600 mt-2 font-hand text-2xl text-center">"털을 짧게 깎으면 속살에 드러나는 나만의 유니크 무늬다멍!"</p>
+            <div class="relative max-w-sm md:max-w-md mx-auto mb-10 md:mb-12 px-2">
+                <div id="secret-spot-card" class="sketch-border bg-white rounded-2xl overflow-hidden p-4 md:p-6 relative group transition-all duration-300 hover:rotate-1 cursor-pointer">
+                    <!-- Spot Pattern Overlay reveal on hover or tap -->
+                    <div class="absolute inset-0 bg-cream/95 opacity-0 group-hover:opacity-100 group-[.revealed]:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center p-4 md:p-6 z-20 pointer-events-none">
+                        <div class="spot-pattern w-20 h-20 md:w-24 md:h-24 rounded-full border-4 border-charcoal mb-4 shadow-[4px_4px_0px_#3a3a3a]"></div>
+                        <h4 class="text-lg md:text-xl font-bold font-cute text-charcoal text-center">앗! 꼬미의 비밀 점박이를 찾으셨군요!</h4>
+                        <p class="text-xl md:text-2xl text-gray-600 mt-2 font-hand text-center">"털을 짧게 깎으면 속살에 드러나는 나만의 유니크 무늬다멍!"</p>
                     </div>
 
                     <!-- Main Vector Illustration of Kkomi -->
-                    <div class="w-full h-64 bg-[#F8F5EE] border-2 border-charcoal rounded-xl flex items-center justify-center relative overflow-hidden py-4">
+                    <div class="w-full h-56 md:h-64 bg-[#F8F5EE] border-2 border-charcoal rounded-xl flex items-center justify-center relative overflow-hidden py-4">
                         <!-- SVG Dog Illustration (Kkomi stylized representational artwork) -->
-                        <svg class="w-48 h-48 text-charcoal" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg class="w-40 h-40 md:w-48 md:h-48 text-charcoal" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <!-- Body -->
                             <rect x="60" y="100" width="80" height="70" rx="35" fill="white" stroke="#3A3A3A" stroke-width="5" />
                             <!-- Spot Marks (Normally subtle, but visible) -->
@@ -227,10 +227,10 @@
                             </g>
                             <!-- Head -->
                             <circle cx="100" cy="80" r="42" fill="white" stroke="#3A3A3A" stroke-width="5" />
-                            <!-- Ears (Floppy/folded cutely, white with charcoal accents) -->
+                            <!-- Ears -->
                             <path d="M 62,60 Q 40,70 50,95 Q 65,95 68,75 Z" fill="white" stroke="#3A3A3A" stroke-width="5" />
                             <path d="M 138,60 Q 160,70 150,95 Q 135,95 132,75 Z" fill="white" stroke="#3A3A3A" stroke-width="5" />
-                            <!-- Eyes (Cute dots) -->
+                            <!-- Eyes -->
                             <circle cx="85" cy="80" r="5" fill="#3A3A3A" />
                             <circle cx="115" cy="80" r="5" fill="#3A3A3A" />
                             <!-- Blush -->
@@ -242,17 +242,17 @@
                         </svg>
 
                         <!-- Hand-drawn hover tag -->
-                        <span class="absolute top-3 right-3 bg-charcoal text-cream font-hand text-xl px-2.5 py-0.5 rounded-md rotate-3 shadow-[2px_2px_0px_#FFEDB3]">
-                            마우스를 올려서 털 속을 구경해봐! 🔍
+                        <span class="absolute top-2.5 right-2.5 bg-charcoal text-cream font-hand text-lg md:text-xl px-2.5 py-0.5 rounded-md rotate-3 shadow-[2px_2px_0px_#FFEDB3] text-center max-w-[180px] sm:max-w-none">
+                            터치해서 털 속을 구경해봐! 🔍
                         </span>
                     </div>
                     
-                    <div class="mt-4 flex justify-between items-center">
+                    <div class="mt-4 flex justify-between items-center gap-2">
                         <div class="text-left">
-                            <h3 class="text-lg font-bold text-charcoal">꼬미 (Ggomi)</h3>
-                            <p class="text-xs text-gray-500">말티즈(로 추정되는 점박이 신사) / 11세</p>
+                            <h3 class="text-base md:text-lg font-bold text-charcoal">꼬미 (Ggomi)</h3>
+                            <p class="text-[10px] md:text-xs text-gray-500">말티즈(추정 점박이 신사) / 11세</p>
                         </div>
-                        <div class="bg-butter py-1 px-3 rounded-full border border-charcoal font-cute font-bold text-sm">
+                        <div class="bg-butter py-1 px-3 rounded-full border border-charcoal font-cute font-bold text-xs md:text-sm whitespace-nowrap">
                             성격: 새침데기 츤데레 🐶
                         </div>
                     </div>
@@ -260,12 +260,12 @@
             </div>
 
             <!-- CTA Buttons -->
-            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center font-cute text-xl">
-                <a href="#history" class="sketch-button bg-butter text-charcoal font-bold py-3 px-8 rounded-xl flex items-center gap-2">
+            <div class="flex flex-col sm:flex-row gap-3.5 justify-center items-center font-cute text-lg md:text-xl px-4">
+                <a href="#history" class="w-full sm:w-auto text-center justify-center sketch-button bg-butter text-charcoal font-bold py-3 px-6 md:px-8 rounded-xl flex items-center gap-2">
                     <span>📖 꼬미의 11년 역사책 열기</span>
                     <i class="fa-solid fa-arrow-down"></i>
                 </a>
-                <a href="#interaction" class="sketch-button bg-white text-charcoal hover:bg-cream/10 font-bold py-3 px-8 rounded-xl flex items-center gap-2 border-2 border-charcoal">
+                <a href="#interaction" class="w-full sm:w-auto text-center justify-center sketch-button bg-white text-charcoal hover:bg-cream/10 font-bold py-3 px-6 md:px-8 rounded-xl flex items-center gap-2 border-2 border-charcoal">
                     <span>🍖 꼬미 간식 주고 쓰다듬기</span>
                     <i class="fa-solid fa-bone"></i>
                 </a>
@@ -274,36 +274,36 @@
     </section>
 
     <!-- History Section -->
-    <section id="history" class="py-24 px-4 bg-[#F8F5EE] border-y-2 border-charcoal relative">
+    <section id="history" class="py-20 px-4 md:px-8 bg-[#F8F5EE] border-y-2 border-charcoal relative">
         <div class="max-w-5xl mx-auto">
             
-            <div class="text-center mb-16">
-                <span class="font-hand text-3xl text-charcoal block mb-2">My Sweet History</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-charcoal tracking-tight inline-block relative">
+            <div class="text-center mb-12 md:mb-16">
+                <span class="font-hand text-2xl md:text-3xl text-charcoal block mb-2">My Sweet History</span>
+                <h2 class="text-2xl md:text-4xl font-extrabold text-charcoal tracking-tight inline-block relative">
                     꼬미의 타임머신: 2개월에서 11살까지
                     <span class="absolute bottom-0 left-0 w-full h-1.5 bg-butter -z-10"></span>
                 </h2>
                 <p class="text-sm text-gray-500 mt-3 font-cute text-lg">고등학생 시절에 처음 만난 꼬질이 아기가 의젓한 대선배 강아지가 되기까지</p>
             </div>
 
-            <!-- Timeline -->
-            <div class="relative border-l-4 border-charcoal ml-4 md:ml-32 py-4">
+            <!-- Timeline (Optimized spacing for mobile layout) -->
+            <div class="relative border-l-2 md:border-l-4 border-charcoal ml-2 md:ml-28 lg:ml-32 py-4">
                 
                 <!-- Timeline Item 1 -->
-                <div class="mb-16 relative pl-8 md:pl-12">
-                    <!-- Dot -->
-                    <div class="absolute -left-[14px] top-1 bg-butter border-4 border-charcoal w-6 h-6 rounded-full z-10"></div>
+                <div class="mb-12 md:mb-16 relative pl-5 md:pl-12">
+                    <!-- Dot Marker Centered on line -->
+                    <div class="absolute -left-[11px] md:-left-[14px] top-1.5 bg-butter border-4 border-charcoal w-5 h-5 md:w-6 md:h-6 rounded-full z-10"></div>
                     
                     <!-- Year Label for Desktop -->
-                    <div class="hidden md:block absolute -left-32 top-0 font-outfit text-2xl font-bold text-charcoal">
+                    <div class="hidden md:block absolute -left-32 top-0 font-outfit text-xl lg:text-2xl font-bold text-charcoal">
                         2015년 봄
                     </div>
 
-                    <div class="sketch-border bg-white rounded-xl p-6 max-w-2xl relative">
-                        <span class="md:hidden inline-block bg-charcoal text-cream font-bold px-2 py-0.5 rounded text-xs mb-3">2015년 봄</span>
-                        <div class="flex flex-col md:flex-row gap-6 items-center">
-                            <div class="w-full md:w-1/3 h-40 bg-cream border border-charcoal rounded-lg flex items-center justify-center relative overflow-hidden">
-                                <svg class="w-24 h-24 text-charcoal" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <div class="sketch-border bg-white rounded-xl p-4 md:p-6 max-w-2xl relative">
+                        <span class="md:hidden inline-block bg-charcoal text-cream font-bold px-2 py-0.5 rounded text-[10px] mb-3">2015년 봄</span>
+                        <div class="flex flex-col md:flex-row gap-4 md:gap-6 items-center">
+                            <div class="w-full md:w-32 lg:w-40 h-32 md:h-32 bg-cream border border-charcoal rounded-lg flex items-center justify-center relative overflow-hidden flex-shrink-0">
+                                <svg class="w-20 h-20 text-charcoal" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <!-- Fluffy body/head combined -->
                                     <path d="M 30,70 C 20,70 20,50 30,45 C 20,35 35,20 50,25 C 65,20 80,35 70,45 C 80,50 80,70 70,70 Z" fill="white" stroke="#3A3A3A" stroke-width="3" />
                                     <!-- Puppy Drooping Ears -->
@@ -322,16 +322,16 @@
                                     <circle cx="40" cy="72" r="6" fill="white" stroke="#3A3A3A" stroke-width="2.5"/>
                                     <circle cx="60" cy="72" r="6" fill="white" stroke="#3A3A3A" stroke-width="2.5"/>
                                 </svg>
-                                <span class="absolute bottom-2 bg-charcoal text-white font-hand text-sm px-2 py-0.5 rounded">2개월 시절 솜뭉치</span>
+                                <span class="absolute bottom-1 bg-charcoal text-white font-hand text-xs px-2 py-0.5 rounded">2개월 시절 솜뭉치</span>
                             </div>
-                            <div class="flex-1">
-                                <h3 class="text-xl font-bold text-charcoal flex items-center gap-2">
-                                    ☁️ 고딩 시절에 찾아온 '꼬질이 솜뭉치'
+                            <div class="flex-1 w-full text-left">
+                                <h3 class="text-lg md:text-xl font-bold text-charcoal flex items-center gap-1.5">
+                                    ☁️ 고딩 시절 만난 '꼬질이 솜뭉치'
                                 </h3>
-                                <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                                <p class="text-gray-600 mt-2 text-xs md:text-sm leading-relaxed">
                                     고등학생 시절, 가족들의 품으로 처음 들어왔던 날을 기억해요. 2개월 남짓 된 꼬미는 말 그대로 한 손에 쏙 들어오는 꼬질꼬질하고 귀여운 솜뭉치 그 자체였습니다. 세상을 낯설어하며 구석에 숨던 겁쟁이 아기 강아지였죠.
                                 </p>
-                                <div class="mt-4 font-hand text-2xl text-butterDark font-bold bg-[#FFFCEB] px-3 py-1.5 rounded border border-butter">
+                                <div class="mt-3.5 font-hand text-xl md:text-2xl text-butterDark font-bold bg-[#FFFCEB] px-3 py-1.5 rounded border border-butter">
                                     "당시 나의 무기는 주먹만 한 귀여움과 폭발적인 소변 횟수였다개!"
                                 </div>
                             </div>
@@ -340,20 +340,20 @@
                 </div>
 
                 <!-- Timeline Item 2 -->
-                <div class="mb-16 relative pl-8 md:pl-12">
-                    <!-- Dot -->
-                    <div class="absolute -left-[14px] top-1 bg-butter border-4 border-charcoal w-6 h-6 rounded-full z-10"></div>
+                <div class="mb-12 md:mb-16 relative pl-5 md:pl-12">
+                    <!-- Dot Marker Centered on line -->
+                    <div class="absolute -left-[11px] md:-left-[14px] top-1.5 bg-butter border-4 border-charcoal w-5 h-5 md:w-6 md:h-6 rounded-full z-10"></div>
                     
                     <!-- Year Label for Desktop -->
-                    <div class="hidden md:block absolute -left-32 top-0 font-outfit text-2xl font-bold text-charcoal">
+                    <div class="hidden md:block absolute -left-32 top-0 font-outfit text-xl lg:text-2xl font-bold text-charcoal">
                         2018년 여름
                     </div>
 
-                    <div class="sketch-border bg-white rounded-xl p-6 max-w-2xl relative">
-                        <span class="md:hidden inline-block bg-charcoal text-cream font-bold px-2 py-0.5 rounded text-xs mb-3">2018년 여름</span>
-                        <div class="flex flex-col md:flex-row gap-6 items-center">
-                            <div class="w-full md:w-1/3 h-40 bg-cream border border-charcoal rounded-lg flex items-center justify-center relative overflow-hidden">
-                                <svg class="w-24 h-24 text-charcoal" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <div class="sketch-border bg-white rounded-xl p-4 md:p-6 max-w-2xl relative">
+                        <span class="md:hidden inline-block bg-charcoal text-cream font-bold px-2 py-0.5 rounded text-[10px] mb-3">2018년 여름</span>
+                        <div class="flex flex-col md:flex-row gap-4 md:gap-6 items-center">
+                            <div class="w-full md:w-32 lg:w-40 h-32 md:h-32 bg-cream border border-charcoal rounded-lg flex items-center justify-center relative overflow-hidden flex-shrink-0">
+                                <svg class="w-20 h-20 text-charcoal" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <!-- Dog Body -->
                                     <rect x="30" y="45" width="40" height="25" rx="12" fill="white" stroke="#3A3A3A" stroke-width="3" />
                                     <!-- Active Legs -->
@@ -365,22 +365,22 @@
                                     <circle cx="68" cy="38" r="16" fill="white" stroke="#3A3A3A" stroke-width="3" />
                                     <!-- Flappy dog ears -->
                                     <path d="M 56,30 Q 46,25 50,40 Q 58,42 58,34" fill="#EAE5DC" stroke="#3A3A3A" stroke-width="3" />
-                                    <!-- Curled dog tail (Maltese trademark cinnmon-roll tail) -->
+                                    <!-- Curled dog tail -->
                                     <path d="M 32,48 C 22,42 18,25 28,20 C 36,16 42,28 34,34 C 30,36 28,30 32,28" stroke="#3A3A3A" stroke-width="3" stroke-linecap="round" fill="none" />
                                     <!-- Eyes & Nose -->
                                     <circle cx="72" cy="35" r="2.5" fill="#3A3A3A"/>
                                     <ellipse cx="78" cy="38" rx="2" ry="1.5" fill="#3A3A3A" />
                                 </svg>
-                                <span class="absolute bottom-2 bg-charcoal text-white font-hand text-sm px-2 py-0.5 rounded">한창 말 안 듣던 3살</span>
+                                <span class="absolute bottom-1 bg-charcoal text-white font-hand text-xs px-2 py-0.5 rounded">한창 말 안 듣던 3살</span>
                             </div>
-                            <div class="flex-1">
-                                <h3 class="text-xl font-bold text-charcoal flex items-center gap-2">
+                            <div class="flex-1 w-full text-left">
+                                <h3 class="text-lg md:text-xl font-bold text-charcoal flex items-center gap-1.5">
                                     ⚡ 천하무적 에너자이저, 꼬데레의 탄생
                                 </h3>
-                                <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                                <p class="text-gray-600 mt-2 text-xs md:text-sm leading-relaxed">
                                     자아를 찾은 3살의 꼬미는 누구보다 시크하고 새침한 ‘츤데레’ 성격을 갖추기 시작했습니다. 불러도 꼬리만 톡톡 치고 모르는 척하기, 하지만 외출하고 돌아오면 기쁨의 모터를 장착하고 귀엽게 싹 말려 올라간 꼬리를 마구 흔들며 반전 매력을 선사했죠.
                                 </p>
-                                <div class="mt-4 font-hand text-2xl text-butterDark font-bold bg-[#FFFCEB] px-3 py-1.5 rounded border border-butter">
+                                <div class="mt-3.5 font-hand text-xl md:text-2xl text-butterDark font-bold bg-[#FFFCEB] px-3 py-1.5 rounded border border-butter">
                                     "쉽게 지지 않는 시크함. 그것이 프로 말티즈의 에티켓."
                                 </div>
                             </div>
@@ -389,20 +389,20 @@
                 </div>
 
                 <!-- Timeline Item 3 -->
-                <div class="relative pl-8 md:pl-12">
-                    <!-- Dot -->
-                    <div class="absolute -left-[14px] top-1 bg-butter border-4 border-charcoal w-6 h-6 rounded-full z-10"></div>
+                <div class="relative pl-5 md:pl-12">
+                    <!-- Dot Marker Centered on line -->
+                    <div class="absolute -left-[11px] md:-left-[14px] top-1.5 bg-butter border-4 border-charcoal w-5 h-5 md:w-6 md:h-6 rounded-full z-10"></div>
                     
                     <!-- Year Label for Desktop -->
-                    <div class="hidden md:block absolute -left-32 top-0 font-outfit text-2xl font-bold text-charcoal">
+                    <div class="hidden md:block absolute -left-32 top-0 font-outfit text-xl lg:text-2xl font-bold text-charcoal">
                         현재 (11세)
                     </div>
 
-                    <div class="sketch-border bg-white rounded-xl p-6 max-w-2xl relative">
-                        <span class="md:hidden inline-block bg-charcoal text-cream font-bold px-2 py-0.5 rounded text-xs mb-3">현재 (11세)</span>
-                        <div class="flex flex-col md:flex-row gap-6 items-center">
-                            <div class="w-full md:w-1/3 h-40 bg-cream border border-charcoal rounded-lg flex items-center justify-center relative overflow-hidden">
-                                <svg class="w-24 h-24 text-charcoal" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <div class="sketch-border bg-white rounded-xl p-4 md:p-6 max-w-2xl relative">
+                        <span class="md:hidden inline-block bg-charcoal text-cream font-bold px-2 py-0.5 rounded text-[10px] mb-3">현재 (11세)</span>
+                        <div class="flex flex-col md:flex-row gap-4 md:gap-6 items-center">
+                            <div class="w-full md:w-32 lg:w-40 h-32 md:h-32 bg-cream border border-charcoal rounded-lg flex items-center justify-center relative overflow-hidden flex-shrink-0">
+                                <svg class="w-20 h-20 text-charcoal" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <!-- Neck and Bust -->
                                     <path d="M 35,70 L 35,85 L 65,85 L 65,70 Z" fill="white" stroke="#3A3A3A" stroke-width="3" />
                                     <!-- Elegant Bowtie -->
@@ -426,16 +426,16 @@
                                     <ellipse cx="50" cy="51" rx="2.5" ry="1.8" fill="#3A3A3A" />
                                     <path d="M 48,55 Q 50,57 52,55" stroke="#3A3A3A" stroke-width="2" stroke-linecap="round" fill="none" />
                                 </svg>
-                                <span class="absolute bottom-2 bg-charcoal text-white font-hand text-sm px-2 py-0.5 rounded">의젓한 점박이 신사</span>
+                                <span class="absolute bottom-1 bg-charcoal text-white font-hand text-xs px-2 py-0.5 rounded">의젓한 점박이 신사</span>
                             </div>
-                            <div class="flex-1">
-                                <h3 class="text-xl font-bold text-charcoal flex items-center gap-2">
+                            <div class="flex-1 w-full text-left">
+                                <h3 class="text-lg md:text-xl font-bold text-charcoal flex items-center gap-1.5">
                                     🎩 "세월은 흘러도 미모는 그대로!" 11년의 역사
                                 </h3>
-                                <p class="text-gray-600 mt-2 text-sm leading-relaxed">
+                                <p class="text-gray-600 mt-2 text-xs md:text-sm leading-relaxed">
                                     어느덧 사람으로 치면 환갑을 훌쩍 넘긴 11살의 대선배님이 되었지만, 꼬미는 여전히 동글동글 아기 같은 동안 미모를 뽐냅니다. 예전보다 더 여유 있고 의젓해졌으며, 매번 짧은 미용을 할 때마다 드러나는 숨겨진 점박이 피부 무늬는 여전히 우리의 가장 큰 웃음 벨입니다.
                                 </p>
-                                <div class="mt-4 font-hand text-2xl text-butterDark font-bold bg-[#FFFCEB] px-3 py-1.5 rounded border border-butter">
+                                <div class="mt-3.5 font-hand text-xl md:text-2xl text-butterDark font-bold bg-[#FFFCEB] px-3 py-1.5 rounded border border-butter">
                                     "이제 눈빛만 봐도 집사들의 얇은 지갑 사정까지 꿰뚫어본다개!"
                                 </div>
                             </div>
@@ -448,67 +448,67 @@
     </section>
 
     <!-- Strength / Identity Cards Section -->
-    <section id="identity" class="py-24 px-4 bg-cream">
+    <section id="identity" class="py-20 px-4 md:px-8 bg-cream">
         <div class="max-w-5xl mx-auto">
             
-            <div class="text-center mb-16">
-                <span class="font-hand text-3xl text-charcoal block mb-2">Unbelievable Charms</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-charcoal tracking-tight inline-block relative">
+            <div class="text-center mb-12 md:mb-16">
+                <span class="font-hand text-2xl md:text-3xl text-charcoal block mb-2">Unbelievable Charms</span>
+                <h2 class="text-2xl md:text-4xl font-extrabold text-charcoal tracking-tight inline-block relative">
                     꼬미의 무시무시한 4대 매력 포인트
                     <span class="absolute bottom-0 left-0 w-full h-1.5 bg-butter -z-10"></span>
                 </h2>
                 <p class="text-sm text-gray-500 mt-3 font-cute text-lg">눈길을 뗄 수 없는 꼬미만의 치명적인 특징을 낱낱이 파헤칩니다.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
                 
                 <!-- Card 1: Spot pattern -->
-                <div class="sketch-border bg-white p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
-                    <div class="absolute top-4 right-4 text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">🐾</div>
-                    <div class="w-12 h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-xl mb-4 text-charcoal">
+                <div class="sketch-border bg-white p-5 md:p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
+                    <div class="absolute top-4 right-4 text-2xl md:text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">🐾</div>
+                    <div class="w-10 h-10 md:w-12 md:h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-lg md:text-xl mb-4 text-charcoal">
                         01
                     </div>
-                    <h3 class="text-xl font-bold text-charcoal mb-2 flex items-center gap-2">
-                        <span>반전 매력의 점박이 무늬</span>
+                    <h3 class="text-lg md:text-xl font-bold text-charcoal mb-2">
+                        반전 매력의 점박이 무늬
                     </h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <p class="text-gray-600 text-xs md:text-sm leading-relaxed mb-4">
                         꼬미는 겉보기에 하얀 강아지 같지만, 미용을 하고 털을 짧게 깎으면 온몸 속살에 유니크하고 힙한 검은색 점박이 패치들이 숨겨져 있습니다! 마치 하얀 도화지에 먹물이 튄 듯한 꼬미만의 비밀스러운 시그니처 패턴입니다.
                     </p>
-                    <div class="bg-gray-50 border-2 border-dashed border-charcoal/30 rounded-xl p-4 flex items-center justify-between overflow-hidden relative">
-                        <span class="text-xs text-gray-500 font-bold z-10">마우스 오버시 미용 시작! ✂️</span>
+                    <div class="bg-gray-50 border-2 border-dashed border-charcoal/30 rounded-xl p-3 md:p-4 flex flex-col sm:flex-row items-center justify-between gap-3 overflow-hidden relative">
+                        <span class="text-[10px] md:text-xs text-gray-500 font-bold">마우스 오버나 터치시 미용 시작! ✂️</span>
                         <!-- Spot Pattern Interaction Block inside the card -->
-                        <div class="w-24 h-12 rounded-lg border border-charcoal bg-white transition-all duration-500 group-hover:bg-charcoal/10 flex items-center justify-center relative overflow-hidden">
+                        <div class="w-full sm:w-24 h-10 rounded-lg border border-charcoal bg-white transition-all duration-500 group-hover:bg-charcoal/10 flex items-center justify-center relative overflow-hidden flex-shrink-0">
                             <div class="absolute inset-0 spot-pattern opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <span class="font-hand text-lg text-charcoal z-10 font-bold bg-white/90 px-1.5 rounded border border-charcoal group-hover:scale-95 transition-transform">점박이 쏙!</span>
+                            <span class="font-hand text-base md:text-lg text-charcoal z-10 font-bold bg-white/90 px-1.5 rounded border border-charcoal group-hover:scale-95 transition-transform">점박이 쏙!</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 2: Curly Tail -->
-                <div class="sketch-border bg-white p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
-                    <div class="absolute top-4 right-4 text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">🐕</div>
-                    <div class="w-12 h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-xl mb-4 text-charcoal">
+                <div class="sketch-border bg-white p-5 md:p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
+                    <div class="absolute top-4 right-4 text-2xl md:text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">🐕</div>
+                    <div class="w-10 h-10 md:w-12 md:h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-lg md:text-xl mb-4 text-charcoal">
                         02
                     </div>
-                    <h3 class="text-xl font-bold text-charcoal mb-2">언제나 싹 말려있는 귀여운 꼬리</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <h3 class="text-lg md:text-xl font-bold text-charcoal mb-2">언제나 싹 말려있는 귀여운 꼬리</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-relaxed mb-4">
                         꼬미의 꼬리는 언제나 시나몬 롤처럼 등 뒤로 귀엽고 앙증맞게 싹 말려 올라가 있습니다. 슬플 때나 기쁠 때나 이 고고하고 완벽한 각도의 말린 꼬리는 트레이드 마크 역할을 톡톡히 하며 시각적 매력을 배가시킵니다.
                     </p>
                     <!-- Trigger wagging tail interactively -->
-                    <button onclick="wagTail()" class="w-full sketch-button bg-butter text-charcoal font-bold py-2 px-4 rounded-xl text-xs flex items-center justify-center gap-2">
+                    <button onclick="wagTail()" class="w-full sketch-button bg-butter text-charcoal font-bold py-2.5 px-4 rounded-xl text-xs flex items-center justify-center gap-2">
                         <span>꼬리 살랑살랑 흔들기</span>
                         <i class="fa-solid fa-wand-magic-sparkles"></i>
                     </button>
                 </div>
 
                 <!-- Card 3: Tsundere character -->
-                <div class="sketch-border bg-white p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
-                    <div class="absolute top-4 right-4 text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">😎</div>
-                    <div class="w-12 h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-xl mb-4 text-charcoal">
+                <div class="sketch-border bg-white p-5 md:p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
+                    <div class="absolute top-4 right-4 text-2xl md:text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">😎</div>
+                    <div class="w-10 h-10 md:w-12 md:h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-lg md:text-xl mb-4 text-charcoal">
                         03
                     </div>
-                    <h3 class="text-xl font-bold text-charcoal mb-2">밀당의 정석, 시크한 츤데레</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <h3 class="text-lg md:text-xl font-bold text-charcoal mb-2">밀당의 정석, 시크한 츤데레</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-relaxed mb-4">
                         "저기요, 너무 쉽게 마음 주면 재미없잖아요?" 부르면 한 번에 안 오고 딴청 피우다가, 주인이 간식이라도 들고 있을 때 혹은 잘 때 슬그머니 옆구리나 발끝에 몸을 밀착하고 자는 극강의 밀당 기술을 구사하는 프로 로맨티시스트입니다.
                     </p>
                     <div class="bg-softPink border border-red-200 rounded-xl p-3 text-xs text-red-600 font-cute text-sm">
@@ -517,18 +517,18 @@
                 </div>
 
                 <!-- Card 4: Age is a number -->
-                <div class="sketch-border bg-white p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
-                    <div class="absolute top-4 right-4 text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">👑</div>
-                    <div class="w-12 h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-xl mb-4 text-charcoal">
+                <div class="sketch-border bg-white p-5 md:p-6 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:-translate-y-1">
+                    <div class="absolute top-4 right-4 text-2xl md:text-3xl opacity-20 group-hover:opacity-100 transition-opacity duration-300">👑</div>
+                    <div class="w-10 h-10 md:w-12 md:h-12 bg-butter rounded-xl border-2 border-charcoal flex items-center justify-center font-bold text-lg md:text-xl mb-4 text-charcoal">
                         04
                     </div>
-                    <h3 class="text-xl font-bold text-charcoal mb-2">여전히 아기 같은 11년 차 동안 미모</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <h3 class="text-lg md:text-xl font-bold text-charcoal mb-2">여전히 아기 같은 11년 차 동안 미모</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-relaxed mb-4">
                         수많은 랜선 이모와 삼촌들이 기겁하는 놀라운 사실! 꼬미는 무려 11세의 중후한(?) 신사입니다. 그러나 여전히 똘망똘망하고 깊고 영롱한 눈빛, 촉촉한 초코칩 코를 유지하며 언제나 우리들의 '영원한 아기 강아지'로 곁을 지키고 있습니다.
                     </p>
-                    <div class="bg-gray-50 border border-charcoal/20 rounded-xl p-3 text-xs text-charcoal font-bold flex justify-between items-center">
+                    <div class="bg-gray-50 border border-charcoal/20 rounded-xl p-3 text-xs text-charcoal font-bold flex justify-between items-center gap-2">
                         <span>종합 건강 등급:</span>
-                        <span class="text-green-600">★★★★★ 매우 튼튼함!</span>
+                        <span class="text-green-600 font-extrabold whitespace-nowrap">★★★★★ 매우 튼튼함!</span>
                     </div>
                 </div>
 
@@ -537,9 +537,9 @@
     </section>
 
     <!-- Interactive / CTA Section: "Play with Kkomi" -->
-    <section id="interaction" class="py-24 px-4 bg-[#F8F5EE] border-t-2 border-charcoal">
+    <section id="interaction" class="py-20 px-4 md:px-8 bg-[#F8F5EE] border-t-2 border-charcoal">
         <div class="max-w-4xl mx-auto">
-            <div class="sketch-border bg-white rounded-3xl p-8 md:p-12 relative overflow-hidden">
+            <div class="sketch-border bg-white rounded-3xl p-5 md:p-12 relative overflow-hidden">
                 <!-- Background stamp -->
                 <div class="absolute -bottom-8 -right-8 w-48 h-48 opacity-10 pointer-events-none">
                     <svg viewBox="0 0 100 100" fill="currentColor" class="text-charcoal">
@@ -553,38 +553,38 @@
                 </div>
 
                 <div class="text-center max-w-2xl mx-auto">
-                    <span class="font-hand text-3xl text-charcoal block mb-1">Interactive Play Zone</span>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-charcoal mb-4">꼬미에게 사랑을 표현해 주세요!</h2>
-                    <p class="text-sm text-gray-500 mb-8 font-cute text-lg">
+                    <span class="font-hand text-2xl md:text-3xl text-charcoal block mb-1">Interactive Play Zone</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-charcoal mb-3">꼬미에게 사랑을 표현해 주세요!</h2>
+                    <p class="text-sm text-gray-500 mb-6 md:mb-8 font-cute text-lg px-2">
                         랜선 이모, 삼촌들의 사랑이 모여 꼬미를 무럭무럭 건강하게 만듭니다. 버튼을 눌러 쓰다듬거나 뼈다귀 맛있는 간식을 줘 보세요!
                     </p>
                 </div>
 
                 <!-- Main Game Layout -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mt-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-center mt-4">
                     
                     <!-- Dog Reaction Viewer -->
-                    <div class="flex flex-col items-center justify-center p-6 bg-cream border-2 border-charcoal rounded-2xl relative">
+                    <div class="flex flex-col items-center justify-center p-5 md:p-6 bg-cream border-2 border-charcoal rounded-2xl relative w-full">
                         <!-- Floating Heart or Bone particles -->
                         <div id="particle-container" class="absolute inset-0 pointer-events-none overflow-hidden rounded-2xl"></div>
 
                         <!-- Status text bubble -->
-                        <div class="bg-charcoal text-cream text-sm py-1 px-3 rounded-xl mb-4 font-hand text-2xl relative">
+                        <div class="bg-charcoal text-cream text-xs md:text-sm py-1.5 px-3 rounded-xl mb-4 font-hand text-2xl relative max-w-[90%] text-center">
                             <span id="kkomi-bubble">"어라? 쓰다듬어 주면 생각은 해볼게..."</span>
                             <!-- Speech bubble pointer -->
                             <div class="absolute bottom-[-6px] left-[50%] -translate-x-1/2 w-3 h-3 bg-charcoal rotate-45"></div>
                         </div>
 
                         <!-- Mini Character Avatar -->
-                        <div class="w-36 h-36 bg-white border-2 border-charcoal rounded-full flex items-center justify-center shadow-inner relative overflow-hidden">
+                        <div class="w-32 h-32 md:w-36 md:h-36 bg-white border-2 border-charcoal rounded-full flex items-center justify-center shadow-inner relative overflow-hidden">
                             <!-- Kkomi face expression -->
-                            <svg id="kkomi-reaction-face" class="w-24 h-24 text-charcoal transition-transform duration-300" viewBox="0 0 100 100" fill="none">
+                            <svg id="kkomi-reaction-face" class="w-20 h-20 md:w-24 md:h-24 text-charcoal transition-transform duration-300" viewBox="0 0 100 100" fill="none">
                                 <!-- Base head -->
                                 <circle cx="50" cy="50" r="38" fill="white" stroke="#3A3A3A" stroke-width="4"/>
                                 <!-- Ears -->
                                 <path id="left-ear" d="M20,30 Q10,35 15,50 Q25,50 24,38" fill="white" stroke="#3A3A3A" stroke-width="3"/>
                                 <path id="right-ear" d="M80,30 Q90,35 85,50 Q75,50 76,38" fill="white" stroke="#3A3A3A" stroke-width="3"/>
-                                <!-- Eyes (Dynamic via JS, default sleepy/chic) -->
+                                <!-- Eyes -->
                                 <g id="kkomi-eyes">
                                     <path d="M 35,48 Q 40,44 45,48" stroke="#3A3A3A" stroke-width="3" stroke-linecap="round" fill="none"/>
                                     <path d="M 55,48 Q 60,44 65,48" stroke="#3A3A3A" stroke-width="3" stroke-linecap="round" fill="none"/>
@@ -599,44 +599,44 @@
                         </div>
 
                         <div class="mt-4 text-center">
-                            <span class="text-xs text-gray-400 font-bold uppercase">현재 기분</span>
-                            <div id="kkomi-status" class="text-lg font-bold text-charcoal">시크하고 도도함 😌</div>
+                            <span class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">현재 기분</span>
+                            <div id="kkomi-status" class="text-base md:text-lg font-bold text-charcoal">시크하고 도도함 😌</div>
                         </div>
                     </div>
 
                     <!-- Action Controls -->
-                    <div class="flex flex-col gap-4">
+                    <div class="flex flex-col gap-4 w-full">
                         
                         <!-- Pet Count Stat card -->
-                        <div class="bg-cream border-2 border-charcoal rounded-xl p-4 flex justify-between items-center shadow-[2px_2px_0px_rgba(58,58,58,1)]">
+                        <div class="bg-cream border-2 border-charcoal rounded-xl p-3.5 md:p-4 flex justify-between items-center shadow-[2px_2px_0px_rgba(58,58,58,1)]">
                             <div class="flex items-center gap-3">
-                                <span class="text-2xl">👋</span>
+                                <span class="text-xl md:text-2xl">👋</span>
                                 <div>
-                                    <h4 class="text-sm font-bold text-charcoal">랜선 쓰다듬기</h4>
-                                    <p class="text-xs text-gray-500">사랑스러운 손길 수</p>
+                                    <h4 class="text-xs md:text-sm font-bold text-charcoal">랜선 쓰다듬기</h4>
+                                    <p class="text-[10px] text-gray-500">사랑스러운 손길 수</p>
                                 </div>
                             </div>
-                            <span id="pet-count-display" class="font-outfit text-2xl font-extrabold text-charcoal">104</span>
+                            <span id="pet-count-display" class="font-outfit text-xl md:text-2xl font-extrabold text-charcoal">104</span>
                         </div>
 
                         <!-- Treat Count Stat card -->
-                        <div class="bg-cream border-2 border-charcoal rounded-xl p-4 flex justify-between items-center shadow-[2px_2px_0px_rgba(58,58,58,1)]">
+                        <div class="bg-cream border-2 border-charcoal rounded-xl p-3.5 md:p-4 flex justify-between items-center shadow-[2px_2px_0px_rgba(58,58,58,1)]">
                             <div class="flex items-center gap-3">
-                                <span class="text-2xl">🦴</span>
+                                <span class="text-xl md:text-2xl">🦴</span>
                                 <div>
-                                    <h4 class="text-sm font-bold text-charcoal">뼈다귀 간식 선물</h4>
-                                    <p class="text-xs text-gray-500">배부른 정도</p>
+                                    <h4 class="text-xs md:text-sm font-bold text-charcoal">뼈다귀 간식 선물</h4>
+                                    <p class="text-[10px] text-gray-500">배부른 정도</p>
                                 </div>
                             </div>
-                            <span id="treat-count-display" class="font-outfit text-2xl font-extrabold text-charcoal">42</span>
+                            <span id="treat-count-display" class="font-outfit text-xl md:text-2xl font-extrabold text-charcoal">42</span>
                         </div>
 
                         <!-- Actions Grid -->
-                        <div class="grid grid-cols-2 gap-3 mt-2 font-cute text-lg">
-                            <button onclick="actionPet()" class="sketch-button bg-butter text-charcoal font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2">
+                        <div class="grid grid-cols-2 gap-3 mt-2 font-cute text-lg md:text-xl">
+                            <button onclick="actionPet()" class="sketch-button bg-butter text-charcoal font-bold py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 min-h-[44px]">
                                 <span>쓰다듬어주기</span>
                             </button>
-                            <button onclick="actionGiveTreat()" class="sketch-button bg-charcoal text-cream font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2">
+                            <button onclick="actionGiveTreat()" class="sketch-button bg-charcoal text-cream font-bold py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 min-h-[44px]">
                                 <span>뼈다귀 주기</span>
                             </button>
                         </div>
@@ -649,12 +649,12 @@
     </section>
 
     <!-- Guestbook Section -->
-    <section id="guestbook" class="py-24 px-4 bg-cream border-t-2 border-charcoal">
+    <section id="guestbook" class="py-20 px-4 md:px-8 bg-cream border-t-2 border-charcoal">
         <div class="max-w-4xl mx-auto">
             
-            <div class="text-center mb-16">
-                <span class="font-hand text-3xl text-charcoal block mb-2">Lansun Cheers</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-charcoal tracking-tight inline-block relative">
+            <div class="text-center mb-12 md:mb-16">
+                <span class="font-hand text-2xl md:text-3xl text-charcoal block mb-2">Lansun Cheers</span>
+                <h2 class="text-2xl md:text-4xl font-extrabold text-charcoal tracking-tight inline-block relative">
                     랜선 이모·삼촌들의 응원 대화방
                     <span class="absolute bottom-0 left-0 w-full h-1.5 bg-butter -z-10"></span>
                 </h2>
@@ -662,29 +662,29 @@
             </div>
 
             <!-- Form and List Container -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
                 
                 <!-- Guestbook Form (1/3 columns) -->
                 <div class="md:col-span-1">
-                    <form id="guestbook-form" onsubmit="addMessage(event)" class="sketch-border bg-white p-6 rounded-2xl sticky top-24">
-                        <h3 class="text-lg font-bold text-charcoal mb-4 flex items-center gap-2">
+                    <form id="guestbook-form" onsubmit="addMessage(event)" class="sketch-border bg-white p-5 md:p-6 rounded-2xl md:sticky md:top-24">
+                        <h3 class="text-base md:text-lg font-bold text-charcoal mb-4 flex items-center gap-2">
                             <i class="fa-solid fa-pen-nib"></i>
                             <span>응원 한마디 남기기</span>
                         </h3>
                         
-                        <div class="space-y-4 text-sm">
+                        <div class="space-y-4 text-xs">
                             <div>
                                 <label class="block text-xs font-bold text-charcoal mb-1" for="nickname">닉네임</label>
                                 <input type="text" id="nickname" required placeholder="예: 구리 랜선이모" 
-                                    class="w-full bg-cream border-2 border-charcoal rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-butter">
+                                    class="w-full bg-cream border-2 border-charcoal rounded-lg p-2.5 focus:outline-none focus:ring-2 focus:ring-butter text-sm min-h-[44px]">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-charcoal mb-1" for="message">메시지</label>
-                                <textarea id="message" required rows="3" placeholder="예: 꼬미야 앞으로 10년만 더 건강하게 맛있는 거 같이 묵자! 사랑해!" 
-                                    class="w-full bg-cream border-2 border-charcoal rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-butter resize-none"></textarea>
+                                <textarea id="message" required rows="3" placeholder="예: 꼬미야 앞으로 10년만 더 건강하자! 사랑해!" 
+                                    class="w-full bg-cream border-2 border-charcoal rounded-lg p-2.5 focus:outline-none focus:ring-2 focus:ring-butter text-sm resize-none"></textarea>
                             </div>
                             
-                            <button type="submit" class="w-full sketch-button bg-butter text-charcoal font-bold font-cute text-lg py-2.5 rounded-xl flex items-center justify-center gap-2">
+                            <button type="submit" class="w-full sketch-button bg-butter text-charcoal font-bold font-cute text-lg py-2.5 rounded-xl flex items-center justify-center gap-2 min-h-[44px]">
                                 <span>방명록 남기기 🐾</span>
                             </button>
                         </div>
@@ -693,18 +693,18 @@
 
                 <!-- Guestbook List (2/3 columns) -->
                 <div class="md:col-span-2">
-                    <div class="sketch-border bg-[#F8F5EE] p-6 rounded-2xl min-h-[400px]">
-                        <div class="flex justify-between items-center mb-6">
-                            <h3 class="font-cute text-2xl font-bold text-charcoal">
+                    <div class="sketch-border bg-[#F8F5EE] p-5 md:p-6 rounded-2xl min-h-[300px] md:min-h-[400px]">
+                        <div class="flex justify-between items-center mb-6 gap-2">
+                            <h3 class="font-cute text-xl md:text-2xl font-bold text-charcoal">
                                 💌 날아온 축하 엽서 (<span id="message-count">0</span>)
                             </h3>
-                            <button onclick="clearMessages()" class="text-xs text-red-500 hover:underline">
-                                <i class="fa-regular fa-trash-can"></i> 전체삭제 (로컬)
+                            <button onclick="clearMessages()" class="text-xs text-red-500 hover:underline flex-shrink-0 min-h-[36px] flex items-center px-2">
+                                <i class="fa-regular fa-trash-can mr-1"></i> 전체삭제
                             </button>
                         </div>
 
                         <!-- Scrollable Message List -->
-                        <div id="messages-list" class="space-y-4 max-h-[500px] overflow-y-auto pr-2">
+                        <div id="messages-list" class="space-y-4 max-h-[450px] md:max-h-[500px] overflow-y-auto pr-1">
                             <!-- Dynamically loaded -->
                         </div>
                     </div>
@@ -716,38 +716,38 @@
     </section>
 
     <!-- Outro Section (Gratitude and Final Message) -->
-    <section class="py-24 px-4 bg-charcoal text-cream text-center relative overflow-hidden">
+    <section class="py-20 px-4 md:px-8 bg-charcoal text-cream text-center relative overflow-hidden">
         <!-- Semi-transparent paw icon in bg -->
         <div class="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
-            <i class="fa-solid fa-dog text-[400px]"></i>
+            <i class="fa-solid fa-dog text-[250px] md:text-[400px]"></i>
         </div>
 
         <div class="max-w-2xl mx-auto z-10 relative">
-            <span class="font-hand text-3xl text-butter block mb-3">A Letter from Kkomi's Family</span>
-            <h2 class="text-3xl md:text-5xl font-extrabold mb-8 tracking-tight text-white font-cute">
+            <span class="font-hand text-2xl md:text-3xl text-butter block mb-3">A Letter from Kkomi's Family</span>
+            <h2 class="text-2xl md:text-4xl font-extrabold mb-6 md:mb-8 tracking-tight text-white font-cute leading-tight">
                 "함께 지내온 11년,<br> 그리고 앞으로 채워갈 날들"
             </h2>
             
-            <p class="text-sm md:text-base text-gray-300 leading-relaxed mb-8 font-cute text-lg px-4">
-                고등학교 시절 솜털 가득하던 아기로 만나 지금까지 건강하게 우리 집의 중심이자 분위기 메이커 역할을 충실히 해 준 꼬미.<br>
+            <p class="text-xs md:text-base text-gray-300 leading-relaxed mb-6 md:mb-8 font-cute text-lg px-2 sm:px-4">
+                고등학교 시절 솜털 가득하던 아기로 만나 지금까지 건강하게 우리 집의 중심이자 분위기 메이커 역할을 충실히 해 준 꼬미.<br><br>
                 비록 기분 파라 가끔 집사를 무안하게 만들고, 까칠하게 꼬리를 싹 세운 채 쌩 돌아서는 새침떼기 신사지만, 네가 곁에서 자리를 지키며 숨 쉬는 것만으로도 온 가족의 하루가 치유와 웃음으로 가득 찬단다.<br><br>
                 앞으로도 꼬미가 좋아하는 간식도 가득, 촉촉한 낮잠도 가득 즐기며 그 유니크한 비밀 점박이를 뽐내며 튼튼하고 씩씩하게 자리를 지켜 주길 바라!
             </p>
 
-            <div class="font-hand text-3xl text-butter font-bold">
+            <div class="font-hand text-2xl md:text-3xl text-butter font-bold">
                 - 꼬미의 영원한 1호 집사 패밀리 올림 -
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-cream border-t-2 border-charcoal py-10 px-6 text-center text-charcoal">
+    <footer class="bg-cream border-t-2 border-charcoal py-8 px-4 md:px-6 text-center text-charcoal">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="text-left">
-                <p class="font-cute text-xl font-bold">🐾 꼬미의 11주년 아카이브</p>
-                <p class="text-xs text-gray-500 mt-1">이 웹사이트는 꼬미의 위트 있고 시크한 정체성을 담은 1인 전용 브랜딩 가이드를 기반으로 만들어졌습니다.</p>
+            <div class="text-left w-full md:w-auto">
+                <p class="font-cute text-lg md:text-xl font-bold">🐾 꼬미의 11주년 아카이브</p>
+                <p class="text-[11px] md:text-xs text-gray-500 mt-1 max-w-lg leading-relaxed">이 웹사이트는 꼬미의 위트 있고 시크한 정체성을 담은 1인 전용 브랜딩 가이드를 기반으로 만들어졌습니다.</p>
             </div>
-            <div class="text-xs text-gray-500">
+            <div class="text-[10px] md:text-xs text-gray-500 text-left md:text-right w-full md:w-auto">
                 <p>© 2026 꼬미 브랜딩 기획 프로젝트. All 반려견 Rights Reserved.</p>
                 <p class="mt-1 font-hand text-lg text-charcoal">"항상 맛있는 것만 묵고 행복하라개!"</p>
             </div>
@@ -787,18 +787,26 @@
             });
         });
 
-        // Initialize state view
+        // Initialize state view & Mobile Spot Card interactions
         window.onload = function() {
             petCountDisplay.textContent = petCount;
             treatCountDisplay.textContent = treatCount;
             renderMessages();
             checkMood();
 
+            // Setup Spot Card Tap interaction for Mobile (Non-hover)
+            const secretCard = document.getElementById('secret-spot-card');
+            if (secretCard) {
+                secretCard.addEventListener('click', function(e) {
+                    this.classList.toggle('revealed');
+                });
+            }
+
             // Set up scroll fade-in observation
             const faders = document.querySelectorAll('.fade-in');
             const observerOptions = {
-                threshold: 0.1,
-                rootMargin: "0px 0px -50px 0px"
+                threshold: 0.05,
+                rootMargin: "0px 0px -30px 0px"
             };
 
             const appearOnScroll = new IntersectionObserver(function(entries, observer) {
@@ -820,17 +828,17 @@
             let totalLove = petCount + treatCount * 2;
             if (totalLove > 220) {
                 kkomiStatus.textContent = "행복한 댕댕이 💖 (꼬리 모터 장착!)";
-                kkomiStatus.className = "text-lg font-bold text-pink-500";
+                kkomiStatus.className = "text-base md:text-lg font-bold text-pink-500";
                 kkomiBubble.textContent = "으히히... 사실 기분 엄청 조타멍! 쓰담쓰담 조아!";
                 setFaceEyes('happy');
             } else if (totalLove > 170) {
                 kkomiStatus.textContent = "기분 나쁘지 않음 😏 (내적 미소)";
-                kkomiStatus.className = "text-lg font-bold text-yellow-600";
+                kkomiStatus.className = "text-base md:text-lg font-bold text-yellow-600";
                 kkomiBubble.textContent = "흥, 조금은 신경 써주는군... 더 해봐라 닝겐!";
                 setFaceEyes('neutral');
             } else {
                 kkomiStatus.textContent = "매우 시크함 😌 (귀찮음 가득)";
-                kkomiStatus.className = "text-lg font-bold text-charcoal";
+                kkomiStatus.className = "text-base md:text-lg font-bold text-charcoal";
                 kkomiBubble.textContent = "쉽게 마음을 허락하진 않는다... 간식부터 대령해라.";
                 setFaceEyes('chic');
             }
@@ -888,7 +896,7 @@
         function spawnParticle(emoji) {
             const container = document.getElementById('particle-container');
             const particle = document.createElement('div');
-            particle.className = 'absolute text-2xl pointer-events-none transition-all duration-1000 ease-out select-none';
+            particle.className = 'absolute text-xl md:text-2xl pointer-events-none transition-all duration-1000 ease-out select-none';
             particle.textContent = emoji;
             
             // Set random starting position near the bottom-middle
@@ -980,12 +988,12 @@
                 const dateStr = `${dateObj.getFullYear()}.${dateObj.getMonth() + 1}.${dateObj.getDate()} ${dateObj.getHours()}:${String(dateObj.getMinutes()).padStart(2, '0')}`;
 
                 item.innerHTML = `
-                    <div class="flex justify-between items-start">
-                        <span class="font-bold text-charcoal text-base">🐶 ${escapeHtml(msg.nickname)}</span>
-                        <span class="text-gray-400 text-[10px]">${dateStr}</span>
+                    <div class="flex justify-between items-start gap-2">
+                        <span class="font-bold text-charcoal text-sm md:text-base">🐶 ${escapeHtml(msg.nickname)}</span>
+                        <span class="text-gray-400 text-[9px] md:text-[10px] whitespace-nowrap">${dateStr}</span>
                     </div>
-                    <p class="text-gray-600 text-sm mt-1.5 leading-relaxed font-cute text-lg">${escapeHtml(msg.text)}</p>
-                    <button onclick="deleteSingleMessage(${msg.id})" class="absolute top-2 right-2 text-red-400 hover:text-red-600 opacity-0 group-hover:opacity-100 transition-opacity text-xs" title="메시지 삭제">
+                    <p class="text-gray-600 text-sm mt-1.5 leading-relaxed font-cute text-lg pr-4">${escapeHtml(msg.text)}</p>
+                    <button onclick="deleteSingleMessage(${msg.id})" class="absolute top-2 right-2 text-red-400 hover:text-red-600 md:opacity-0 group-hover:opacity-100 transition-opacity text-xs p-1" title="메시지 삭제">
                         <i class="fa-solid fa-xmark"></i>
                     </button>
                 `;
